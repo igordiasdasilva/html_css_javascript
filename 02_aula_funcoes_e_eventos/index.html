@@ -3,31 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Formulário Simples</title>
+    <title>Formulário</title>
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
   <body>
-    <main class="container">
-      <form id="form-simples" class="card" autocomplete="on">
-        <h1 class="titulo">Formulário</h1>
-
-        <label for="campo-input" class="label">Digite algo</label>
-        <input
-          type="text"
-          id="campo-input"
-          name="campo_input"
-          class="input"
-          placeholder="Escreva aqui..."
-        />
-
-        <button type="submit" id="btn-enviar" class="btn">Enviar</button>
-
-        <!-- área opcional para você mostrar o resultado via JS -->
-        <div id="resultado" class="resultado"></div>
-      </form>
+    <main class="page">
+      <section class="card">
+        <h1>Cadastro</h1>
+        <form action="#" method="post" novalidate>
+          <div class="field">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" />
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" />
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" />
+          </div>
+          <div class="field">
+            <label for="nascimento">Data de nascimento</label>
+            <input id="nascimento" name="nascimento" type="date" required />
+          </div>
+          <button type="submit" id="btn-salvar" class="btn btn_salvar">
+            Salvar
+          </button>
+        </form>
+      </section>
+      <section class="resultado" id="resultado"></section>
     </main>
-
-    <!-- opcional: já deixa o script linkado para você criar depois -->
     <script src="./assets/js/app.js"></script>
   </body>
 </html>

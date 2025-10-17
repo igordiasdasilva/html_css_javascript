@@ -1,29 +1,28 @@
-const email = Document.querySelector("#email");
-const nome = Document.querySelector("#nome");
-const telefone = Document.querySelector("#telefone");
-const data_de_nascimento = Document.querySelector("#data-de-nascimento");
-const btnSalvar = Document.querySelector("#btn_Salvar");
+const email = document.querySelector("#email");
+const nome = document.querySelector("#nome");
+const telefone = document.querySelector("#telefone");
+const nascimento = document.querySelector("#nascimento");
+const btnSalvar = document.querySelector("#btn-salvar");
 
+btnSalvar.addEventListener("click", (e) => {
+  e.preventDefault();
 
-const nomeValor = nome.value
-const emailValor = email.value
-const telefoneValor = telefone.value
-const btnSalvarValor = btn_Salvar.value
+  const dados = {
+    nome: nome.value,
+    email: email.value,
+    telefone: telefone.value,
+    nascimento: nascimento.value,
+  };
 
-btn_Salvar.addEventlistenear("click", (e) =>{
-  console.log(btn_SalvarValor);
-  e.preventDefault(e);
+  if (!nome.value || !email.value || !telefone.value || !nascimento.value) {
+    return console.log("Campos não pode ser vazios!");
+  }
+
+  console.log(dados);
 });
 
-email.addEventlistenear("input", () => {
-    console.log(emailValor)
-   
-})
-nome.addEventlistenear("input", () => {
-    console.log(nomeValor)
-    
-})
-telefone.addEventlistenear("input", () => {
-    console.log(telefoneValor)
-    
-})
+nome.addEventListener("input", () => {});
+
+email.addEventListener("input", () => {});
+
+telefone.addEventListener("input", () => {});
